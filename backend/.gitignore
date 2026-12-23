@@ -1,0 +1,19 @@
+# Ingore the data but show file structure
+/data/*
+!/data/raw/
+!/data/processed/
+
+/data/raw/*
+!/data/raw/texbook/ .gitkeep
+
+/data/processed/*
+!/data/processed/texbook/
+
+/data/processed/texbook/*
+/data/processed/texbook/markdown/ .gitkeep
+/data/processed/texbook/pdf/ .gitkeep
+
+
+
+
+
