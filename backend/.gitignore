@@ -4,16 +4,22 @@
 !/data/processed/
 
 /data/raw/*
-!/data/raw/texbook/
-/data/raw/texbook/*
-!/data/raw/texbook/.gitkeep
+!/data/raw/textbook/
+/data/raw/textbook/*
+!/data/raw/textbook/.gitkeep
 
 /data/processed/*
-!/data/processed/texbook/
+!/data/processed/textbook/
 
-/data/processed/texbook/*
-!/data/processed/texbook/markdown/.gitkeep
-!/data/processed/texbook/pdf/.gitkeep
+/data/processed/textbook/*
+!/data/processed/textbook/markdown/
+!/data/processed/textbook/pdf/
+
+/data/processed/textbook/markdown/*
+!/data/processed/textbook/markdown/.gitkeep
+
+/data/processed/textbook/pdf/*
+!/data/processed/textbook/pdf/.gitkeep
 
 
 
