@@ -28,7 +28,7 @@ def save_pdf_chapters(pdf_path: Path, chapters_path: Path):
 
         for page_number in range(start_page_number, end_page_number):
             writer.add_page(reader.pages[page_number])
-        chapter_file_path = chapters_path / f"{index + 1:02d}_{get_valid_filename(chapter_title)}.pdf"
+        chapter_file_path = chapters_path / f"{index + 1:02d}_{get_valid_filename(chapter_title)}"
         with open(chapter_file_path, "wb") as file_stream:
             writer.write(file_stream)
 
