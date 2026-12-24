@@ -38,13 +38,13 @@ parser = argparse.ArgumentParser(
 parser.add_argument(
     "--pdf-path", 
     type=Path,
-    required=True,
+    default=Path("data\\raw\\textbook\\Mathematics Textbook Grade 11.pdf"),
     help="Path to the PDF file."
 )
 parser.add_argument(
     "--chapters-path", 
     type=Path,
-    required=True,
+    default=Path("data\\processed\\textbook\\pdf"),
     help="Directory to save the split PDF chapter files."
 )
 args = parser.parse_args()
