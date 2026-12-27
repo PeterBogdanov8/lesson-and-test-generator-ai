@@ -13,7 +13,16 @@ def convert_markdown(pdf_path: Path, markdown_path: Path):
     options = ConfigParser({
         "output_format": "markdown",
         "mode": "balanced", 
-        "force_ocr": True
+        "force_ocr": True,
+        "disable_image_extraction": True,
+        "redo_inline_math": True,
+        "use_llm": True,
+        "llm_service": "marker.services.ollama.OllamaService",
+        "ollama_base_url": "http://localhost:11434",
+        "ollama_model": "qwen2.5vl:7b",
+        "timeout": 180,
+        "max_concurrency": 1,
+        "max_tokens": 8192
     })
     converter = PdfConverter(
         config=options.generate_config_dict(),
